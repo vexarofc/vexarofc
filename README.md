@@ -12,7 +12,7 @@ i reverse software and write low-level code. shaders too.
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/hexdump-narrow.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hexdump-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hexdump.svg" />
-    <img src="./assets/hexdump.svg" width="100%" alt="hex dump: This program cannot be run in DOS mode." />
+    <img src="./assets/hexdump.svg" width="85%" alt="hex dump: This program cannot be run in DOS mode." />
   </picture>
 </p>
 
