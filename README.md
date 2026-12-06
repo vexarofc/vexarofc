@@ -1,8 +1,8 @@
+<div align="center">
+
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./header.svg" /><source media="(prefers-color-scheme: light)" srcset="./header-light.svg" /><img src="./header.svg" width="100%" alt="" /></picture>
 </p>
-
-# >_ vexar
 
 i reverse software and write low-level code. shaders too.
 
@@ -62,3 +62,5 @@ i reverse software and write low-level code. shaders too.
   <a href="https://discord.com/users/1387821227699208375"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/discord.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/discord.svg" /><img src="./assets/icons/discord.svg" height="34" alt="Discord" /></picture></a>
   <a href="mailto:vexaroffc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/email.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/email.svg" /><img src="./assets/icons/email.svg" height="34" alt="Email" /></picture></a>
 </p>
+
+</div>
